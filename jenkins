@@ -4,6 +4,7 @@ pipeline {
     environment {
         DOCKER_IMAGE = "nagavenihs112/jenkins-docker"
         IMAGE_TAG = "build-${BUILD_NUMBER}"
+        PATH = "C:\Program Files\Docker\Docker\resources\bin\docker;${env.PATH}"
     }
 
     stages {
